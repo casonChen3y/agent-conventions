@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated agent configs (users run agent-conventions.py to generate these)
+.claude/rules/
+.claude/skills/
+.claude/commands/
+!.claude/commands/agent-sync.md
+.trae/rules/
+.trae/skills/
+.trae/commands/
+.cursor/rules/
+.cursor/skills/
+.cursor/commands/
+.codebuddy/rules/
+.codebuddy/skills/
+.codebuddy/commands/
+.codex/rules/
+.codex/skills/
+.codex/commands/
+.kiro/steering/
+.kiro/skills/
+.kiro/agents/
+CLAUDE.md
+AGENTS.md
+CODEBUDDY.md
+
+# Sync config (user-specific)
+sync-config.yaml
+_rules-source/
+
+# OS
+.DS_Store
+Thumbs.db
